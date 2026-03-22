@@ -70,3 +70,15 @@ Completed full reward cycle:
 - Reward claimed successfully
 
 This simulates a real reward workflow between two participants on the Tempo testnet.
+
+## MPP (Machine Payment Protocol)
+
+This token can be used for machine-to-machine payments.
+
+Example:
+
+- A service charges 1 mrUSD per request
+- A user sends payment using TIP-20 token
+- Rewards are distributed to the service owner
+
+This simulates API monetization using Tempo.
